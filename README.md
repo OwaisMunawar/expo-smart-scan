@@ -5,7 +5,7 @@ On-device receipt and document scanning for Expo: Vision / ML Kit OCR, document 
 [![CI](https://github.com/OwaisMunawar/expo-smart-scan/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/expo-smart-scan/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey.svg)](#features)
-[![Expo SDK](https://img.shields.io/badge/Expo%20SDK-57-000020.svg)](https://docs.expo.dev/versions/v57.0.0/)
+[![Expo SDK](https://img.shields.io/badge/Expo%20SDK-58-000020.svg)](https://docs.expo.dev/versions/v58.0.0/)
 
 <p align="center">
   <img src="docs/screenshot-scan.png" width="270" alt="Foundation Models run: OCR boxes and document outline over the sample receipt, latency stats and a verification warning" />
@@ -85,7 +85,7 @@ Design decisions and the alternatives that were rejected are written up in
 
 | Layer            | Technology                                                                            |
 | ---------------- | ------------------------------------------------------------------------------------- |
-| Module framework | Expo Modules API (SDK 57), React Native 0.86                                          |
+| Module framework | Expo Modules API (SDK 58), React Native 0.88                                          |
 | iOS              | Swift 6, Vision, ImageIO, Foundation Models (iOS 26+, weak-linked)                    |
 | Android          | Kotlin, ML Kit Text Recognition 16 (bundled Latin model)                              |
 | Shared logic     | TypeScript (strict, `noUncheckedIndexedAccess`)                                       |
